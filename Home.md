@@ -7,7 +7,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Demo: ReverseText](https://github.com/PureMVC/puremvc-dart-demo-reversetext/wiki)
 
 ## Status
-Production
+Production - Version 1.3
 
 ## Platforms / Technologies
 * [Google Dart](http://www.dartlang.org)
