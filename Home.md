@@ -5,7 +5,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Unit Tests](https://github.com/PureMVC/puremvc-dart-multicore-unittests/wiki)
 * [Discussion](http://forums.puremvc.org/index.php?board=98.0)
 * [Overview Presentation](http://puremvc.tv/#P002)
-* [Circle us on Google Plus](http://google.com/+puremvc)
+* [Circle on Google Plus](http://google.com/+puremvc)
 
 ## Demos
 * [Reverse Text](https://github.com/PureMVC/puremvc-dart-demo-reversetext/wiki)
