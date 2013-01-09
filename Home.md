@@ -3,7 +3,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 
 Unit Tests are included in this repository.
 
-* NOTE: To use in your app, you can simply [add it to your project's pubspec.yaml as a dependency](http://pub.dartlang.org/packages/puremvc).
+To use in your app, you can simply [add it to your project's pubspec.yaml as a dependency](http://pub.dartlang.org/packages/puremvc).
 
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Dart/multicore/puremvc.html&desc=PureMVC%20API%20Docs:%20PureMVC%20MultiCore%20for%20Dart)
 * [Discussion](http://forums.puremvc.org/index.php?board=98.0)
